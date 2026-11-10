@@ -3,13 +3,13 @@
                       xsi:schemaLocation="http://maven.apache.org/plugins/maven-archetype-plugin/archetype-descriptor/1.0.0 https://maven.apache.org/xsd/archetype-descriptor-1.0.0.xsd">
     <id>tinystruct-archetype</id>
     <name>tinystruct archetype</name>
-    <version>1.0.0</version>
+    <version>1.0.9</version>
     <requiredProperties>
         <requiredProperty key="package">
             <defaultValue>com.example.app</defaultValue>
         </requiredProperty>
         <requiredProperty key="tinystructVersion">
-            <defaultValue>1.7.22</defaultValue>
+            <defaultValue>1.7.38</defaultValue>
         </requiredProperty>
     </requiredProperties>
     <fileSets>
@@ -50,9 +50,10 @@
             </includes>
         </fileSet>
         <fileSet filtered="true">
-            <directory>.agent/skills/tinystruct-dev</directory>
+            <directory>.agent/skills/tinystruct-patterns</directory>
             <includes>
                 <include>SKILL.md</include>
+                <include>references/*.md</include>
             </includes>
         </fileSet>
     </fileSets>
